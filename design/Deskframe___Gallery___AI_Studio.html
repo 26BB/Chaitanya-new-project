@@ -1,0 +1,413 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Deskframe — Laptop Wallpapers &amp; AI Studio</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="857af542b95c1acb===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#005230',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#146C43',
+        'light-on-primary-container': '#98EAB7',
+        'light-secondary': '#904D00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FE932C',
+        'light-on-secondary-container': '#663500',
+        'light-tertiary': '#782E35',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#96454B',
+        'light-on-tertiary-container': '#FFCCCD',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F9F9F8',
+        'light-on-background': '#1A1C1C',
+        'light-surface': '#F9F9F8',
+        'light-surface-dim': '#DADAD9',
+        'light-surface-bright': '#F9F9F8',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F4F3',
+        'light-surface-container': '#EEEEED',
+        'light-surface-container-high': '#E8E8E7',
+        'light-surface-container-highest': '#E2E2E2',
+        'light-on-surface': '#1A1C1C',
+        'light-surface-variant': '#DBE5DB',
+        'light-on-surface-variant': '#3F4941',
+        'light-outline': '#6F7A71',
+        'light-outline-variant': '#BFC9BF',
+        'light-inverse-surface': '#2F3130',
+        'light-inverse-on-surface': '#F1F1F0',
+        'light-inverse-primary': '#86D8A5',
+        'dark-primary': '#86D8A5',
+        'dark-on-primary': '#00391F',
+        'dark-primary-container': '#146C43',
+        'dark-on-primary-container': '#98EAB7',
+        'dark-secondary': '#FFB77D',
+        'dark-on-secondary': '#4D2600',
+        'dark-secondary-container': '#D97707',
+        'dark-on-secondary-container': '#3C1C00',
+        'dark-tertiary': '#FFB3B5',
+        'dark-on-tertiary': '#5B1820',
+        'dark-tertiary-container': '#96454B',
+        'dark-on-tertiary-container': '#FFCCCD',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121414',
+        'dark-on-background': '#E2E2E2',
+        'dark-surface': '#121414',
+        'dark-surface-dim': '#121414',
+        'dark-surface-bright': '#383939',
+        'dark-surface-container-lowest': '#0C0F0E',
+        'dark-surface-container-low': '#1A1C1C',
+        'dark-surface-container': '#1E2020',
+        'dark-surface-container-high': '#282A2A',
+        'dark-surface-container-highest': '#333535',
+        'dark-on-surface': '#E2E2E2',
+        'dark-surface-variant': '#3F4941',
+        'dark-on-surface-variant': '#BFC9BF',
+        'dark-outline': '#89938A',
+        'dark-outline-variant': '#3F4941',
+        'dark-inverse-surface': '#E2E2E2',
+        'dark-inverse-on-surface': '#2F3130',
+        'dark-inverse-primary': '#146C43',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Instrument Serif"', 'sans-serif'],
+        'headline': ['"Instrument Serif"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Navigation Shell -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-xl h-16 flex items-center justify-between gap-gutter-lg">
+        <a href="GalleryHome.html" class="flex items-center gap-gutter-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded-sm">
+          <span class="material-symbols-outlined text-light-primary" aria-hidden="true">crop_16_9</span>
+          <span data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Deskframe</span>
+        </a>
+
+        <nav aria-label="Primary" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="#gallery" data-design-text-token="label-lg" class="font-label text-label-lg text-light-primary">Gallery</a>
+          <a href="#packs" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change ease-state-change">Creator Packs</a>
+          <a href="#ai-studio" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change ease-state-change">AI Studio</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <a href="../wallpaper-detail/WallpaperDetail.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-surface-container text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-high font-label text-label-md transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined" aria-hidden="true">laptop_mac</span>
+            <span data-design-text-token="label-md">Preview Mode</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-7xl w-full mx-auto px-gutter-xl py-gutter-xl flex flex-col gap-section">
+
+      <!-- Editorial Hero Spotlight: Featured Creator Pack -->
+      <section id="packs" aria-label="Featured creator pack" class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-xl shadow-sm">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+            <div class="flex items-center gap-gutter-sm">
+              <span data-design-text-token="label-md" class="font-label text-label-md px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container">Featured Pro Pack</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">14 Scenes · 5K</span>
+            </div>
+
+            <h1 data-design-text-token="display-lg" class="font-display text-display-lg text-light-on-surface text-balance">
+              Nordic Timber Vol. 04
+            </h1>
+
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty max-w-prose">
+              Warm cedar slats, sunlit travertine, and quiet studio shadows calibrated for 16:9 and 16:10 laptop displays.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+              <a href="../wallpaper-detail/WallpaperDetail.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg" class="tabular-nums">Get Pack — $12</span>
+              </a>
+
+              <a href="../wallpaper-detail/WallpaperDetail.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-light-surface-container text-light-on-surface border border-light-outline-variant font-label text-label-lg hover:bg-light-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg">Inspect in 5K</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7">
+            <a href="../wallpaper-detail/WallpaperDetail.html" class="block aspect-video rounded-md overflow-hidden bg-light-surface-container-high border border-light-outline-variant">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDboPFUBuip03rweG0cyXWFwGgUVJ9qFDTYnpPH9UpVxgTkywsZHBpbYp46w7yixGeMsLS8YSrbtmpOcwLZc1OA9c2hNxJUpaZhQUJ_cFW6QQXsxtXyIsfmUf7R_XwKiFxTpGoe3uLE1uEdJzj28X2BeoXawQDOSxfWw0CPMnZyPNa-6J24RpoYne26GCJPw1Yv_mK_fyF91XCkIJEuIAgkVNCIJ6nRtY77vuMSum_iXBC3HN-_hOkEbxHC" alt="Nordic Timber Vol. 04 sunlit architectural studio wallpaper" class="w-full h-full object-cover hover:scale-[1.01] transition-transform duration-surface-enter ease-surface-enter" data-stitch-original-src="ed4b3f64d3f52f86===../../images/hero_nordic_timber.jpg">
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Inline AI Studio Prompt Bar -->
+      <section id="ai-studio" aria-label="Custom AI Wallpaper Studio" class="rounded-xl bg-light-surface-container-low border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Custom AI Scene Studio</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Describe a calm desktop atmosphere or filter the curated 5K archive.</p>
+          </div>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">Output: 5120 × 2880 · 16:9</span>
+        </div>
+
+        <form id="ai-prompt-form" data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" role="search" class="flex items-center w-full rounded-full bg-light-surface-container-lowest border border-light-outline-variant pl-gutter-lg pr-gutter-xs py-gutter-xs focus-within:border-light-primary focus-within:ring-2 focus-within:ring-light-primary/20 transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-light-primary mr-gutter-sm" aria-hidden="true">auto_awesome</span>
+          <input id="ai-prompt-input" type="search" aria-label="Search wallpapers or describe a custom AI scene" placeholder="Describe a scene (e.g. &#39;misty cedar cabin at dawn&#39;) or search by keyword..." class="w-full bg-transparent border-none focus:ring-0 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant">
+          <button type="submit" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container transition-colors duration-state-change ease-state-change shrink-0">
+            <span data-design-text-token="label-md">Generate Scene</span>
+          </button>
+        </form>
+
+        <div id="ai-status-banner" hidden class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant px-gutter-md py-gutter-sm flex items-center justify-between gap-gutter-md">
+          <p id="ai-status-text" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface"></p>
+          <a href="../wallpaper-detail/WallpaperDetail.html" data-design-text-token="label-md" class="font-label text-label-md text-light-primary hover:underline">Open in Preview</a>
+        </div>
+      </section>
+
+      <!-- Curated Gallery & Filters -->
+      <section id="gallery" aria-label="Wallpaper gallery" class="flex flex-col gap-gutter-lg">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-gutter-md">
+          <div class="flex flex-wrap items-center gap-gutter-sm" role="group" aria-label="Filter wallpapers">
+            <button type="button" data-filter="all" data-component-id="chip-filter-selected" data-component-type="chip" data-component-variant="filter" aria-pressed="true" class="filter-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-md transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-md">All Wallpapers</span>
+            </button>
+            <button type="button" data-filter="free" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" class="filter-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant hover:bg-light-surface-container font-label text-label-md transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-md">Free Curated</span>
+            </button>
+            <button type="button" data-filter="pack" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" class="filter-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant hover:bg-light-surface-container font-label text-label-md transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-md">Pro Packs</span>
+            </button>
+            <button type="button" data-filter="nature" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" class="filter-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant hover:bg-light-surface-container font-label text-label-md transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-md">Nature</span>
+            </button>
+            <button type="button" data-filter="architecture" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" class="filter-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant hover:bg-light-surface-container font-label text-label-md transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-md">Architecture</span>
+            </button>
+          </div>
+
+          <span id="gallery-count" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">6 Wallpapers</span>
+        </div>
+
+        <!-- 3-Column 16:9 Wallpaper Grid -->
+        <div id="wallpaper-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+
+          <a href="../wallpaper-detail/WallpaperDetail.html" data-tier="free" data-category="nature" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="wallpaper-card group h-full rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md shadow-sm hover:shadow-md hover:border-light-primary transition-colors duration-state-change ease-state-change flex flex-col gap-gutter-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <div class="w-full aspect-video rounded-md bg-light-surface-container-high overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCyt-riwsUdqs_YWz1ZHzxnNSdC1TKVo5yo1LTEd0BMVb1DcnghJ5htEh3pe-NF-IQy12eRpxRruV7wrOtUcbZG4Gi0QQdwLEA-10WG4UrMs5QiNXs6t9WwazxsCFYw7lNIY6zRaEMdz4y8-ehT_qhS2KeOVxCfIV5eOw_XKv2iAGteRk3d0GmbO0fCxe60cIPlNeFbQ5fRMAd6ElvJjzK9k0_Ik-AcBFbW_18AT5wQok31MOpU4PCZ" alt="Alpine Dawn Mist 5K laptop wallpaper" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter ease-surface-enter" data-stitch-original-src="b06ae6be370be2a0===../../images/wp_alpine_dawn.jpg">
+            </div>
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <div>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Alpine Dawn Mist</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Free · Clara Lindqvist</p>
+              </div>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant tabular-nums">5K</span>
+            </header>
+          </a>
+
+          <a href="../wallpaper-detail/WallpaperDetail.html" data-tier="free" data-category="nature" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="wallpaper-card group h-full rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md shadow-sm hover:shadow-md hover:border-light-primary transition-colors duration-state-change ease-state-change flex flex-col gap-gutter-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <div class="w-full aspect-video rounded-md bg-light-surface-container-high overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrB_Vj9Oqd44m2t9PQIsSQNCjf-ECAFGZMJNjMEiTfgC_T_ILUxDHGRzHpPr3Fr7X26ov8hMCgn8V9dkVqNPwRPRYKXIaYYNn6mIaB_EeTVI8wlswv3QQA91Qit-qlU3uaYFuGl00ob6jziXjR6eo1cTZ6HDGShRCj9z5ahmcqpfRQN79zA4j_Bzd8vKmDv5F-CwqrfcH7MJHuyS8AKaNMQ6TAnay6te3gublQrIOM29d-1sn0nsIw" alt="Kyoto Moss Garden 5K laptop wallpaper" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter ease-surface-enter" data-stitch-original-src="72198ddb51714075===../../images/wp_kyoto_moss.jpg">
+            </div>
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <div>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Kyoto Moss Garden</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Free · Kenji Sato</p>
+              </div>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant tabular-nums">5K</span>
+            </header>
+          </a>
+
+          <a href="../wallpaper-detail/WallpaperDetail.html" data-tier="pack" data-category="nature" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="wallpaper-card group h-full rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md shadow-sm hover:shadow-md hover:border-light-primary transition-colors duration-state-change ease-state-change flex flex-col gap-gutter-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <div class="w-full aspect-video rounded-md bg-light-surface-container-high overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAUI9CR5PxwHiFnOT-VIe-i6-Cx3sO31qEyBnjU963KFWbkSLJsZGCBk1xAIAxdfBXALw6AD-zu8dB2o8lNb7JDkQbC3yMbWwmnDwz6esz-OyJrttdAluI1wjqym2_TOhsUS0vrhyR5OPGSV9PrnDlLyJ5ywD_ddTdQJ1Ad5OGQQCBq_mFramMXg2qZLQ0vStwR46nBp0GF45AR3ALIx5BfayIwGLHYCum1mpXZg-fcfjMYpaZtf4L4r_1Yjw" alt="Terracotta Dune Study 5K laptop wallpaper" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter ease-surface-enter" data-stitch-original-src="b40e2115860b3c0b===../../images/wp_terracotta_dune.jpg">
+            </div>
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <div>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Terracotta Dune Study</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-secondary tabular-nums">Pro Pack · $9</p>
+              </div>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant tabular-nums">5K</span>
+            </header>
+          </a>
+
+          <a href="../wallpaper-detail/WallpaperDetail.html" data-tier="pack" data-category="architecture" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="wallpaper-card group h-full rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md shadow-sm hover:shadow-md hover:border-light-primary transition-colors duration-state-change ease-state-change flex flex-col gap-gutter-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <div class="w-full aspect-video rounded-md bg-light-surface-container-high overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrALA8U-LxOP7RkNrO9GyjIxIrL_gEQYk-jK3FYNHgSn96D8V7526VOpnKR4kEQ8dYsHNNQ7Sz3sdLows8k_p9syjBqS7mpV-H9ZIvp6ajj7zArMJuDIVKK4UyxPofdIVUBquo6NC_ZVYOi0nCjwa39W7CtRY9Sp-UP3h-8c5rTUmR6GdQySjBEKViyLl1mRW4HauXCA9pY0WCkzHOxWuVR0m3yBqg3j22mVfysqOBFAFUK_4SKbhA2z5D9O" alt="Travertine Archways 5K laptop wallpaper" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter ease-surface-enter" data-stitch-original-src="2d0f6150eb1f088a===../../images/wp_brutalist_arch.jpg">
+            </div>
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <div>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Travertine Archways</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-secondary tabular-nums">Pro Pack · $12</p>
+              </div>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant tabular-nums">5K</span>
+            </header>
+          </a>
+
+          <a href="../wallpaper-detail/WallpaperDetail.html" data-tier="free" data-category="architecture" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="wallpaper-card group h-full rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md shadow-sm hover:shadow-md hover:border-light-primary transition-colors duration-state-change ease-state-change flex flex-col gap-gutter-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <div class="w-full aspect-video rounded-md bg-light-surface-container-high overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCVfodU4Z5Rf44XPzVs8NA3-LWZIeRLhEwwI0AYsQKWWdFj_JXKnA6LMFLo0arKwonHgChnhy16kXJHWz3tdrfRT4WhXNTt17hHBNwMyV6kVD9tDAp_lo1pqWX8ifqGltvrtA-MggBo3d-mRg7g7qg-JdwyDuyfzeJQDQTDLxL26y1aTxup-MC_rf0buQsBGV6CrFu6-5Rkv9fXSD_0-j-SJZcyNiX0MBmSNJ9xBsHd09PL7he2Dw84lKQ" alt="Linen &amp; Ceramic Light 5K laptop wallpaper" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter ease-surface-enter" data-stitch-original-src="f34dad406df98a45===../../images/wp_ceramic_still.jpg">
+            </div>
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <div>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Linen &amp; Ceramic Light</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Free · Elena Rossi</p>
+              </div>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant tabular-nums">4K</span>
+            </header>
+          </a>
+
+          <a href="../wallpaper-detail/WallpaperDetail.html" data-tier="free" data-category="nature" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="wallpaper-card group h-full rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md shadow-sm hover:shadow-md hover:border-light-primary transition-colors duration-state-change ease-state-change flex flex-col gap-gutter-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <div class="w-full aspect-video rounded-md bg-light-surface-container-high overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrC8B3x274QT07vT_j7u21USGIVhg9QL1Rohq7IqBfMsLj8lQopLsEGO_fcu9a4c7ypIy6e5jzTS--3Vf4E6iX-NUK4eyNIYNkxZlQPIJbJAqmcasXEiPUJnXUaNNcmDjAKFwvJjv2wOzir5-fXMVkAjk_Nd4Wxe2g0-mxTKHd2EO0Yt1ybAzjYmThnkudsUwg7LCf2iHfwd5rPku5Y9iXzEx8lkGK1XEJCo4E447F4wVQvnD5Ae6EBGt8E" alt="Atlantic Twilight Horizon 5K laptop wallpaper" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-surface-enter ease-surface-enter" data-stitch-original-src="aa01031f15527cb1===../../images/wp_ocean_horizon.jpg">
+            </div>
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <div>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Atlantic Twilight Horizon</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Free · Jonas Weber</p>
+              </div>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant tabular-nums">5K</span>
+            </header>
+          </a>
+
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer Shell -->
+    <footer class="border-t border-light-outline-variant bg-light-surface">
+      <div class="max-w-7xl mx-auto px-gutter-xl py-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+        <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Deskframe · Curated 4K &amp; 5K Laptop Wallpapers</span>
+        <div class="flex items-center gap-gutter-lg">
+          <a href="#gallery" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface">Display Calibration</a>
+          <a href="#packs" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface">Creator Licensing</a>
+          <a href="#ai-studio" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface">AI Usage</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      const chips = document.querySelectorAll('.filter-chip');
+      const cards = document.querySelectorAll('.wallpaper-card');
+      const countEl = document.getElementById('gallery-count');
+      const aiForm = document.getElementById('ai-prompt-form');
+      const aiInput = document.getElementById('ai-prompt-input');
+      const aiBanner = document.getElementById('ai-status-banner');
+      const aiText = document.getElementById('ai-status-text');
+
+      chips.forEach((chip) => {
+        chip.addEventListener('click', () => {
+          const filter = chip.getAttribute('data-filter');
+          chips.forEach((c) => {
+            const active = c === chip;
+            c.setAttribute('aria-pressed', active ? 'true' : 'false');
+            if (active) {
+              c.className = 'filter-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-md transition-colors duration-state-change ease-state-change';
+            } else {
+              c.className = 'filter-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-lowest text-light-on-surface-variant border border-light-outline-variant hover:bg-light-surface-container font-label text-label-md transition-colors duration-state-change ease-state-change';
+            }
+          });
+
+          let visible = 0;
+          cards.forEach((card) => {
+            const tier = card.getAttribute('data-tier');
+            const cat = card.getAttribute('data-category');
+            const show = filter === 'all' || tier === filter || cat === filter;
+            card.hidden = !show;
+            if (show) visible += 1;
+          });
+          countEl.textContent = visible + (visible === 1 ? ' Wallpaper' : ' Wallpapers');
+        });
+      });
+
+      aiForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const prompt = aiInput.value.trim();
+        if (!prompt) return;
+        aiText.textContent = 'AI Studio generated a 5120×2880 scene for "' + prompt + '".';
+        aiBanner.hidden = false;
+      });
+    })();
+  </script>
+
+
+</body></html>
